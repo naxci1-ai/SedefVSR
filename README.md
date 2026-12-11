@@ -12,7 +12,7 @@ Turn old, soft or low-resolution footage into crisp **4× super-resolution** wit
 diffusion model tuned for consumer NVIDIA GPUs — inside a clean, commercial-grade
 desktop app with a live **Single | Split** compare view.
 
-[![Version](https://img.shields.io/badge/version-1.0.13-3995F5?style=for-the-badge)](https://sedefvsr.nuhyurdu.com)
+[![Version](https://img.shields.io/badge/version-1.0.15-3995F5?style=for-the-badge)](https://sedefvsr.nuhyurdu.com)
 [![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://sedefvsr.nuhyurdu.com)
 [![GPU](https://img.shields.io/badge/NVIDIA-GPU%20%2B%20NVENC-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](https://sedefvsr.nuhyurdu.com)
 [![Upscale](https://img.shields.io/badge/output-4x%20%2F%202K%20%2F%204K-9C4DCC?style=for-the-badge)](https://sedefvsr.nuhyurdu.com)
@@ -100,6 +100,18 @@ redistribution of the application or its bundled components is not permitted.
 `diffusion model` · `video enhancer` · `AI upscaling` · `NVIDIA GPU` · `NVENC` ·
 `HEVC` · `AV1` · `Windows` · `video restoration` · `old footage restore` ·
 `frame interpolation quality` · `PyTorch` · `Qt6`
+
+## 🆕 Versions
+
+| Version | Date | What's new | Download |
+|---|---|---|---|
+| **1.0.15** | Dec 2026 | starting chunk size chosen by video resolution, decoder auto-recovery, audio sync fixes, per-file chunk reset | [HF](https://huggingface.co/datasets/Nexus24/SedefVSR/resolve/main/SedefVSR-v1.0.15-Setup.exe) |
+| **1.0.14** | Dec 2026 | no more automatic sign-out — login persists, license check runs silently | [HF](https://huggingface.co/datasets/Nexus24/SedefVSR/resolve/main/SedefVSR-v1.0.14-Setup.exe) |
+| **1.0.12** | Nov 2026 | completely redesigned interface | [HF](https://huggingface.co/datasets/Nexus24/SedefVSR/resolve/main/SedefVSR-v1.0.12-Setup.exe) |
+| **1.0.11** | Nov 2026 | export fixes for episode-style file names | [HF](https://huggingface.co/datasets/Nexus24/SedefVSR/resolve/main/SedefVSR-v1.0.11-Setup.exe) |
+| **1.0.10** | Nov 2026 | export accuracy fixes (frame-exact segments, audio) | [HF](https://huggingface.co/datasets/Nexus24/SedefVSR/resolve/main/SedefVSR-v1.0.10-Setup.exe) |
+
+Older builds stay available in the dataset files above.
 
 ---
 
